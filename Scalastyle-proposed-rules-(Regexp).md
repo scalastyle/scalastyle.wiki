@@ -1,4 +1,5 @@
-This page contains proposed rules for Scalastyle. These rules are from Checkstyle, and do not necessarily apply to Scalastyle.
+This page contains proposed rules for Scalastyle, category Regexp.
+
 # Regexp
 ## RegexpSingleline
 A check for detecting single lines that match a supplied regular expression. Works with any file type. Rationale: This check can be used to prototype checks

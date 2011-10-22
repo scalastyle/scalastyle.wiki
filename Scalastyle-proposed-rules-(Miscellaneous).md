@@ -1,4 +1,5 @@
-This page contains proposed rules for Scalastyle. These rules are from Checkstyle, and do not necessarily apply to Scalastyle.
+This page contains proposed rules for Scalastyle, section Miscellaneous.
+
 # Miscellaneous
 ## NewlineAtEndOfFile
 Checks whether files end with a new line. Rationale: Any source files and text files in general should end with a newline character, especially when using

@@ -1,4 +1,5 @@
-This page contains proposed rules for Scalastyle. These rules are from Checkstyle, and do not necessarily apply to Scalastyle.
+This page contains proposed rules for Scalastyle, category Size Violations.
+
 # Size Violations
 ## ExecutableStatementCount
 Restricts the number of executable statements to a specified limit.
