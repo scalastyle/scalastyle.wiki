@@ -18,14 +18,14 @@ The &quot;double-checked locking&quot; idiom (DCL) tries to avoid the runtime co
 private static theInstance = null;
 private MySingleton() {}
 public MySingleton getInstance() {
-	if ( theInstance == null ) {
-		// synchronize only if necessary
-		synchronized( MySingleton.class ) {
-			if ( theInstance == null ) {
-				theInstance = new MySingleton();
-			}
-		}
-	}
+    if ( theInstance == null ) {
+        // synchronize only if necessary
+        synchronized( MySingleton.class ) {
+            if ( theInstance == null ) {
+                theInstance = new MySingleton();
+            }
+        }
+    }
 }
 } `
 The problem with the DCL idiom in Java is that it just does not work correctly. Using it introduces bugs that are extremely hard to track down and reproduce. The <a href="http://www.cs.umd.edu/~pugh/java/memoryModel/DoubleCheckedLocking.html"> &quot;Double-Checked Locking is Broken&quot; Declaration</a> has an in depth explanation of the exact problem which has to do with the semantics of the Java memory model.

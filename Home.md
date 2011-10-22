@@ -32,7 +32,7 @@ List of pages:
       <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Imports)">Scalastyle proposed rules (Imports)</a></strong>
     </li>
     <li>
-      <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Javadoc-Comments)">Scalastyle proposed rules (Javadoc Comments)</a></strong>
+      <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Scaladoc-Comments)">Scalastyle proposed rules (Scaladoc Comments)</a></strong>
     </li>
     <li>
       <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Metrics)">Scalastyle proposed rules (Metrics)</a></strong>

@@ -13,10 +13,10 @@ Checks the placement of right curly braces ('}') for else, try, and catch tokens
 Finds nested blocks, i.e. blocks that are used freely in the code. Rationale: Nested blocks are often leftovers from the debugging process, they confuse the reader.
 For example this Check finds the obsolete braces in
 `public void guessTheOutput() {
-	int whichIsWich = 0;
-	{
-		int whichIsWhich = 2;
-	}
-	System.out.println("value = " + whichIsWhich);
+    int whichIsWich = 0;
+    {
+        int whichIsWhich = 2;
+    }
+    System.out.println("value = " + whichIsWhich);
 }`
  and debugging / refactoring leftovers such as `// if (conditionThatIsNotUsedAnyLonger) { System.out.println("unconditional"); }`

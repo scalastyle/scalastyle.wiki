@@ -37,7 +37,7 @@ where the year information is not static. For example, consider the following he
     line 12: ^/\*\*
     line 13: ^ \*([^/]|$)
     line 14: ^ \*/
-	
+    
 Lines 1 and 6 demonstrate a more compact notation for 71 '/' characters.
 Line 4 enforces that the copyright notice includes a four digit year.
 Line 5 is an example how to enforce revision control keywords in a file header.
