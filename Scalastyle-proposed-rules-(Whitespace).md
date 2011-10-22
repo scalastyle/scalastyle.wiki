@@ -5,6 +5,7 @@ This page contains proposed rules for Scalastyle, category Whitespace.
 ## GenericWhitespace
 Checks that the whitespace around the Generic tokens [ and ] is correct to the <i>typical</i> convention.
 For example the following is legal:
+
     val x: List[Integer] = List[Integer]();
     val y: List[List[Integer]] = List[List[Integer]]();
     
