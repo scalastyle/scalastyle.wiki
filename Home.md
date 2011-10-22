@@ -1,5 +1,6 @@
 Welcome to the Scalastyle wiki. The following pages contain a list of proposed rules for Scalastyle. There is one page per category of rules. Each page contains a list of rules for that category.
 
+The list of rules and indeed categories are completely inspired by and stolen from the excellent Checkstyle.
 
 Please feel free to modify the text of these pages, in particular:
 
