@@ -1,4 +1,5 @@
-This page contains proposed rules for Scalastyle. These rules are from Checkstyle, and do not necessarily apply to Scalastyle.
+This page contains proposed rules for Scalastyle, category Imports.
+
 # Imports
 ## AvoidStarImport
 Checks that there are no import statements that use the _ notation.
