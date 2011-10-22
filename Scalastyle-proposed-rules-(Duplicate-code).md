@@ -1,4 +1,6 @@
-This page contains proposed rules for Scalastyle. These rules are from Checkstyle, and do not necessarily apply to Scalastyle.
+This page contains proposed rules for Scalastyle, category Duplicate Code.
+
 # Duplicate code
 ## Duplicate code
-## StrictDuplicateCode
+
+Finds duplicate code between files and/or classes
