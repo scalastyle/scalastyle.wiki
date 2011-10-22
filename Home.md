@@ -52,4 +52,25 @@ List of pages:
     <li>
       <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Whitespace)">Scalastyle proposed rules (Whitespace)</a></strong>
     </li>
+    <li>
+      <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Uncapitalized-Identifier-Pattern-Matching)">Scalastyle proposed rules (Uncapitalized-Identifier-Pattern-Matching)</a></strong>
+    </li>
+    <li>
+      <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Null)">Scalastyle proposed rules (Null)</a></strong>
+    </li>
+    <li>
+      <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Return)">Scalastyle proposed rules (Return)</a></strong>
+    </li>
+    <li>
+      <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Application-Trait)">Scalastyle proposed rules (Application-Trait)</a></strong>
+    </li>
+    <li>
+      <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Lazy-Val-Overriding)">Scalastyle proposed rules (Lazy-Val-Overriding)</a></strong>
+    </li>
+    <li>
+      <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Package-Decl-Matching-FS)">Scalastyle proposed rules (Package-Decl-Matching-FS)</a></strong>
+    </li>
+    <li>
+      <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(XML-literals)">Scalastyle proposed rules (XML-literals)</a></strong>
+    </li>
   </ul>
