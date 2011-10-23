@@ -10,7 +10,6 @@ Please feel free to modify the text of these pages, in particular:
 List of categories:
 
 * <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Annotations)">Annotations</a></strong>
-* <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Application-Trait)">Application-Trait</a></strong>
 * <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Block-Checks)">Block Checks</a></strong>
 * <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Class-Design)">Class Design</a></strong>
 * <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Coding)">Coding</a></strong>
