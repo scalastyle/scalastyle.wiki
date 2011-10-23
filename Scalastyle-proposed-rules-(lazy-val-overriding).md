@@ -8,6 +8,6 @@ override val (with no 'lazy') or override def when abstract definition is a val 
 
 ## Configuration
 
-* EarlyInit
-* LazyVal
+* early-init: accept only early-initialization block
+* lazy val: accept only lazy val
 * both
