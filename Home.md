@@ -20,6 +20,7 @@ List of categories:
 * <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Metrics)">Metrics</a></strong>
 * <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Miscellaneous)">Miscellaneous</a></strong>
 * <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Modifiers)">Modifiers</a></strong>
+* <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Naming Conventions)">Naming Conventions</a></strong>
 * <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Null)">Null</a></strong>
 * <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Package-Decl-Matching-FS)">Package-Decl-Matching-FS</a></strong>
 * <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Regexp)">Regexp</a></strong>
