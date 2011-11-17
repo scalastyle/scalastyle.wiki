@@ -26,7 +26,7 @@ List of categories:
 * <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Regexp)">Regexp</a></strong>
 * <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Return)">Return</a></strong>
 * <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Scaladoc-Comments)">Scaladoc Comments</a></strong>
-* <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Size-Violations)">Size Violations</a></strong>
+* <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Size-Violations)">Size Violations</a></strong> (In progress, Nicolas)
 * <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Types)">Types</a></strong>
 * <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Uncapitalized-Identifier-Pattern-Matching)">Uncapitalized-Identifier-Pattern-Matching</a></strong>
 * <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Whitespace)">Whitespace</a></strong>
