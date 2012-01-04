@@ -6,7 +6,7 @@ This page contains proposed rules for Scalastyle, section Modifiers.
 Checks that the order of modifiers conforms to the suggestions in the Scala style guide. The correct order is: to be defined.
 
 ## RedundantModifier
-[MJF can you have redundant modifiers in Scala?] Checks for redundant modifiers in:
+[MJF can you have redundant modifiers in Scala? Yes, abstract trait T] Checks for redundant modifiers in:
 
 * interface and annotation definitions,
 * the final modifier on methods of final classes, and 
