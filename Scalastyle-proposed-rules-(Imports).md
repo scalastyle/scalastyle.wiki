@@ -6,7 +6,7 @@ Checks that there are no import statements that use the _ notation.
 Rationale: Importing all classes from a package or static members from a class leads to tight coupling between packages or classes and might
 lead to problems when a new version of a library introduces name clashes.
 
-## IllegalImport
+## IllegalImport (Partially Done)
 Checks for imports from a set of illegal packages. By default, the check rejects all sun.* packages since programs that contain direct calls to the sun.* packages are
 <a href="http://java.sun.com/products/jdk/faq/faq-sun-packages.html">not 100% Pure Java</a>. To reject other packages, set property illegalPkgs to a list of the illegal packages. 
 
