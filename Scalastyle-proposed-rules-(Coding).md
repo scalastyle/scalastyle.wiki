@@ -7,7 +7,7 @@ The check allows to not add a comma if both left and right curlys are on the sam
 `return new int[] { 0 };`
 Rationale: Putting this comma in makes it easier to change the order of the elements or add new elements on the end. 
 
-## CovariantEquals
+## CovariantEquals (Done)
 Checks that classes that define a covariant equals() method also override method equals(java.lang.Object).
 Inspired by <a href="http://www.cs.umd.edu/~pugh/java/bugs/docs/findbugsPaper.pdf">findbugs</a>.
 Rationale: Mistakenly defining a covariant equals() method without overriding method equals(java.lang.Object) can produce unexpected runtime behaviour. 
@@ -48,7 +48,7 @@ Limitations: If the equals method is overridden or a covariant equals method is 
 then rearranging the called on object and parameter may have unexpected results
 Java's Autoboxing feature has an affect on how this check is implemented.
 
-## EqualsHashCode
+## EqualsHashCode (Done)
 Checks that classes that override equals() also override hashCode().
 Rationale: The contract of equals() and hashCode() requires that equal objects have the same hashCode.
 Hence, whenever you override equals() you must override hashCode() to ensure that your class can be used in collections that are hash based. 
@@ -72,7 +72,7 @@ Checks for assignments in subexpressions, such as in val s = Integer.toString(i 
 Rationale: With the exception of for iterators, all assignments should occur in their own toplevel statement to increase readability.
 With inner assignments like the above it is difficult to see all places where a variable is set. 
 
-## MagicNumber
+## MagicNumber (Partially done)
 Checks that there are no "magic numbers", where a magic number is a numeric literal that is not defined as a constant. By default, -1, 0, 1, and 2 are not considered to be magic numbers. 
 
 ## MissingSwitchDefault
@@ -105,7 +105,7 @@ Restricts nested if-else blocks to a specified depth (default = 1).
 ## NestedTryDepth
 Restricts nested try blocks to a specified depth (default = 1). 
 
-## NoClone
+## NoClone (Done)
 Checks that the clone method is not overridden from the Object class.
 Rationale: The clone method relies on strange/hard to follow rules that do not work it all situations.
 Consequently, it is difficult to override correctly. Below are some of the rules/reasons why the clone method should be avoided.
@@ -133,7 +133,7 @@ Just keep in mind if this type of polymorphic cloning is required then a properl
 Much of this information was taken from Effective Java: Programming Language Guide First Edition by Joshua Bloch pages 45-52.
 Give Bloch credit for writing an excellent book. This check is almost exactly the same as the {@link NoFinalizerCheck} 
 
-## NoFinalizer
+## NoFinalizer (Done)
 Verifies there are no finalize() methods defined in a class.
 
 ## SuperClone
@@ -151,7 +151,7 @@ This unfortunately leads to code that inadvertantly catchs NPE, OutOfMemoryError
 This check can be used to ensure that types are not declared to be thrown. Declaring to throw java.lang.Error or java.lang.RuntimeException is almost never acceptable.
 
 ## PackageDeclaration
-Ensure a class is has a package declaration, and (optionally) whether the package name matches the directory name for the source file.
+Ensure a class has a package declaration, and (optionally) whether the package name matches the directory name for the source file.
 Rationale: Classes that live in the null package cannot be imported. Many novice developers are not aware of this.
 
 ## ReturnCount
@@ -168,11 +168,6 @@ of interfaces and as such are not types themselves.
 [MJF] TODO to be updated to fit in with Scala Style guide
 According to <a href="http://java.sun.com/docs/codeconv/html/CodeConventions.doc2.html#1852"> Code Conventions for the Java Programming Language</a> , the parts of a class or interface declaration should appear in the following order: <ol> <li> Class (static) variables. First the public class variables, then the protected, then package level (no access modifier), and then the private. </li> <li> Instance variables. First the public class variables, then the protected, then package level (no access modifier), and then the private. </li> <li> Constructors </li> <li> Methods </li> </ol> 
 
-## ParameterAssignment
-Disallow assignment of parameters.
-Rationale: Parameter assignment is often considered poor programming practice. Forcing developers to declare parameters as final is often onerous.
-Having a check ensure that parameters are never assigned would give the best of both worlds.
-
 ## ExplicitInitialization
 Checks if any class or object member explicitly initialized to default for its type value (null for object references, zero for numeric types and char and false for boolean.
 Rationale: each instance variable gets initialized twice, to the same value.
@@ -186,16 +181,6 @@ Rationale: Scala allows "_" anywhere within the switch statement. But it is more
 
 ## MissingCtor
 Checks that classes (except abtract one) define a ctor and don't rely on the default one. 
-
-## FallThrough
-[MJF] not sure if this applies to Scala
-Checks for fall through in switch statements Finds locations where a case contains Java code - but lacks a break, return, throw or continue statement.
-The check honores special comments to supress the warning.
-By default the text "fallthru", "fall through", "fallthrough", "falls through" and "fallsthrough" are recognized (case sensitive).
-The comment containing this words must be a one-liner and must be on the last none-empty line before the case triggering the warning or on the same
-line before the case (urgly, but possible).
-` switch (i){ case 0: i++; // fall through case 1: i++; // falls through case 2: { i++; } // fallthrough case 3: i++; /* fallthru */case 4: i++ break; } `
-Note: the check works in assumption that there is no unreachable code in the case. 
 
 ## MultipleStringLiterals
 Checks for multiple occurrences of the same string literal within a single file.
