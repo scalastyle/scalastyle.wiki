@@ -34,7 +34,7 @@ Checks the policy on how to wrap lines on operators.
 ## ParenPad
 Checks the policy on the padding of parentheses; i.e. whether a space is required after a left parenthesis and before a right parenthesis, or such spaces are forbidden.
 
-## FileTabCharacter
+## FileTabCharacter (Done)
 Checks that there are no tab characters ('\t') in the source code. Rationale:
 
 * Developers should not need to configure the tab width of their text editors in order to be able to read source code. 
