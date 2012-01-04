@@ -4,11 +4,11 @@ This page contains proposed rules for Scalastyle, category Size Violations.
 ## ExecutableStatementCount
 Restricts the number of executable statements to a specified limit.
 
-## FileLength
+## FileLength (Done)
 Checks for long source files.
 Rationale: If a source file becomes very long it is hard to understand. Therefore long classes should usually be refactored into several individual classes that focus on a specific task.
 
-## LineLength
+## LineLength (Done)
 Checks for long lines. Rationale: Long lines are hard to read in printouts or if developers have limited screen space for the source code,
 e.g. if the IDE displays additional information like project tree, class hierarchy, etc. 
 
@@ -20,7 +20,7 @@ several individual methods that focus on a specific task.
 Checks for long anonymous inner classes. Rationale: If an anonymous inner class becomes very long it is hard to understand and to see the flow of the method
 where the class is defined. Therefore long anonymous inner classes should usually be refactored into a named inner class. See also Bloch, Effective Java, p. 93.
 
-## ParameterNumber
+## ParameterNumber (Done)
 Checks the number of parameters of a method or constructor.
 
 ## OuterTypeNumber
