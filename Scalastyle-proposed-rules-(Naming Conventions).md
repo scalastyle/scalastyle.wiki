@@ -9,13 +9,13 @@ Checks that the method names follow the regular expression [a-z][a-zA-Z]*
 * regex: the regular expression to use
 * ignoreNonAlphaMethodNames: if true, only check method names with alphanumeric characters in, so def +() will not be checked, but def foo+() will be.
 
-## ClassNames
+## ClassNames (Done)
 Checks that the class names follow the regular expression [A-Z][a-zA-Z]*
 
 ### Parameters
 * regex: the regular expression to use
 
-## ObjectNames
+## ObjectNames (Done)
 Checks that the object names follow the regular expression [A-Z][a-zA-Z]*
 
 ### Parameters
