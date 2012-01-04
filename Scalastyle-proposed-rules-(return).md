@@ -1,4 +1,4 @@
-## Purpose
+## Purpose (Done)
 
 Using return in Scala is not idiomatic and is mainly supported for the sake of interoperability with Java.
 
