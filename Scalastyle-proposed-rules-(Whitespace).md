@@ -41,7 +41,7 @@ Checks that there are no tab characters ('\t') in the source code. Rationale:
 * From the Apache jakarta coding standards: In a distributed development environment, when the commit messages get sent to a mailing list, they are almost impossible to
 read if you use tabs.
 
-## WhitespaceAfter
+## WhitespaceAfter (Partially Done)
 Checks that a token is followed by whitespace. 
 
 ## WhitespaceAround
