@@ -34,4 +34,4 @@ List of categories:
 
 Developer documentation:
 
-* <strong><a href="/scalastyle/scalastyle/wiki/developer-guide)">Developer Guide</a></strong>
+* <strong><a href="/scalastyle/scalastyle/wiki/developer-guide">Developer Guide</a></strong>
