@@ -2,8 +2,8 @@
 
 ## Pre-requisites
 
-1 [git](http://gitscm.com/)
-2 [Maven 2](http://maven.apache.org/)
+* [git](http://gitscm.com/)
+* [Maven 2](http://maven.apache.org/)
 
 ## Source control (git & github) & building:
 
@@ -39,10 +39,9 @@ Then, when you've finished, go onto github, and create a pull request so that th
 Pull requests are always welcome. To create a pull request, go to your repo, and click on `Pull Request`. Enter the commit details, and submit it. This will create
 an issue in github for scalastyle, which will notify the maintainers. The following things make it more likely that we will accept your pull request:
 
-1 We do Test Driven Development. Please create tests for your code.
-2 The pull request is a single commit. This means that there will only be one log message for the change. This makes it a lot easier for everyone. See the section on squashing.
-3 The code has the correct style. To check this, you can use Scalastyle :-). Seriously, use the scalastyle_dev_config.xml to check your code.
-When we have a maven plugin, this will be enforced. If anyone is interested in writing a maven plugin, please feel free.
+* We do Test Driven Development. Please create tests for your code.
+* The pull request is a single commit. This means that there will only be one log message for the change. This makes it a lot easier for everyone. See the section on squashing.
+* The code has the correct style. To check this, you can use Scalastyle :-). Seriously, use the scalastyle_dev_config.xml to check your code. When we have a maven plugin, this will be enforced. If anyone is interested in writing a maven plugin, please feel free.
 
 ## What to work on
 
