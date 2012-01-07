@@ -31,3 +31,7 @@ List of categories:
 * <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Uncapitalized-Identifier-Pattern-Matching)">Uncapitalized-Identifier-Pattern-Matching</a></strong>
 * <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Whitespace)">Whitespace</a></strong>
 * <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(XML-literals)">XML-literals</a></strong>
+
+Developer documentation:
+
+* <strong><a href="/scalastyle/scalastyle/wiki/developer-guide)">Developer Guide</a></strong>
