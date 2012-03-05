@@ -1,7 +1,7 @@
 This page contains proposed rules for Scalastyle, category Headers.
 
 # Headers
-## Header
+## Header (Done)
 
 Checks that a source file begins with a specified header.
 Property headerFile specifies a file that contains the required header.
