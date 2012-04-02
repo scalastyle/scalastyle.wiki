@@ -1,52 +1,14 @@
 This page contains proposed rules for Scalastyle, for the category Coding.
 
 # Coding
-## ArrayTrailingComma
-Checks that array initialization contains a trailing comma. `int[] a = new int[] { 1, 2, 3, };`
-The check allows to not add a comma if both left and right curlys are on the same line. 
-`return new int[] { 0 };`
-Rationale: Putting this comma in makes it easier to change the order of the elements or add new elements on the end. 
 
 ## CovariantEquals (Done)
 Checks that classes that define a covariant equals() method also override method equals(java.lang.Object).
 Inspired by <a href="http://www.cs.umd.edu/~pugh/java/bugs/docs/findbugsPaper.pdf">findbugs</a>.
 Rationale: Mistakenly defining a covariant equals() method without overriding method equals(java.lang.Object) can produce unexpected runtime behaviour. 
 
-## DoubleCheckedLocking
-The &quot;double-checked locking&quot; idiom (DCL) tries to avoid the runtime cost of synchronization. An example that uses the DCL idiom is this:
-`public class MySingleton {
-private static theInstance = null;
-private MySingleton() {}
-public MySingleton getInstance() {
-    if ( theInstance == null ) {
-        // synchronize only if necessary
-        synchronized( MySingleton.class ) {
-            if ( theInstance == null ) {
-                theInstance = new MySingleton();
-            }
-        }
-    }
-}
-} `
-The problem with the DCL idiom in Java is that it just does not work correctly. Using it introduces bugs that are extremely hard to track down and reproduce. The <a href="http://www.cs.umd.edu/~pugh/java/memoryModel/DoubleCheckedLocking.html"> &quot;Double-Checked Locking is Broken&quot; Declaration</a> has an in depth explanation of the exact problem which has to do with the semantics of the Java memory model.
-The DoubleCheckedLocking check will find source code where a test is wrapped in a synchronized block that is wrapped in the same test, like in the example above.
-
 ## EmptyStatement
 Detects empty statements (standalone ;). 
-
-## EqualsAvoidNull
-Checks that any combination of String literals with optional assignment is on the left side of an equals() comparison.
-The check also processes String.equalsIgnoreCase() invocations (which can be suppressed).
-Rationale: Calling the equals() method on String literals will avoid a potential NullPointerException.
-Also, it is pretty common to see null check right before equals comparisons which is not necessary in the below example.
-For example: `val nullString. String = null;
-nullString.equals("My_Sweet_String"); `
-should be refactored to: `val nullString: String = null;
-"My_Sweet_String".equals(nullString);`
-Limitations: If the equals method is overridden or a covariant equals method is defined and the implementation is incorrect
-(where s.equals(t) does not return the same result as t.equals(s))
-then rearranging the called on object and parameter may have unexpected results
-Java's Autoboxing feature has an affect on how this check is implemented.
 
 ## EqualsHashCode (Done)
 Checks that classes that override equals() also override hashCode().
@@ -66,23 +28,14 @@ A simple example is the java.lang.Boolean class. In order to save memory and CPU
 Constructor invocations should be replaced by calls to Boolean.valueOf(). Some extremely performance sensitive projects may require the use of factory methods
 for other classes as well, to enforce the usage of number caches or object pools.
 
-## InnerAssignment
-[MJF] Not sure about this one: could be a possible source of errors because the assignment returns Unit?
-Checks for assignments in subexpressions, such as in val s = Integer.toString(i = 2);.
-Rationale: With the exception of for iterators, all assignments should occur in their own toplevel statement to increase readability.
-With inner assignments like the above it is difficult to see all places where a variable is set. 
-
 ## MagicNumber (Partially done)
 Checks that there are no "magic numbers", where a magic number is a numeric literal that is not defined as a constant. By default, -1, 0, 1, and 2 are not considered to be magic numbers. 
+Currently, this just checks for the use of numbers other than those above. It should not warn about the use of magic number if the assignment is a simple val f = 4 in an object.
 
 ## MissingSwitchDefault
 Checks that pattern matches have "_" clause. Rationale: It's usually a good idea to introduce a default case in every pattern match statement.
 Even if the developer is sure that all currently possible cases are covered, this should be expressed in the default branch, e.g. by using an assertion.
 This way the code is protected aginst later changes, e.g. introduction of new types in an enumeration type. 
-
-## ModifiedControlVariable
-Check for ensuring that for loop control variables are not modified inside the for block. An example is: `for (int i = 0; i &lt; 1; i++) { i++; } `
-Rationale: If the control variable is modified inside the loop body, the program flow becomes more difficult to follow. An option is to replace the for loop with a while loop.
 
 ## RedundantThrows
 Checks for redundant exceptions declared in throws clause such as duplicates, unchecked exceptions or subclasses of another declared exception.
@@ -155,7 +108,7 @@ Ensure a class has a package declaration, and (optionally) whether the package n
 Rationale: Classes that live in the null package cannot be imported. Many novice developers are not aware of this.
 
 ## ReturnCount
-Restricts the number of return statements. Default = 2. Ignores specified methods (equals() by default).
+Restricts the number of return statements. Default = 2.
 Rationale: Too many return points can be indication that code is attempting to do too much or may be difficult to understand.
 
 ## IllegalType
@@ -174,13 +127,6 @@ Rationale: each instance variable gets initialized twice, to the same value.
 Java initializes each instance variable to its default value (0 or null) before performing any initialization specified in the code.
 So in this case, x gets initialized to 0 twice, and bar gets initialized to null twice. So there is a minor inefficiency.
 This style of coding is a hold-over from C/C++ style coding, and it shows that the developer isn't really confident that Java really initializes instance variables to default values.
-
-## DefaultComesLast
-Check that the "_" is after all the cases in a pattern match statement.
-Rationale: Scala allows "_" anywhere within the switch statement. But it is more readable if it comes after the last case. 
-
-## MissingCtor
-Checks that classes (except abtract one) define a ctor and don't rely on the default one. 
 
 ## MultipleStringLiterals
 Checks for multiple occurrences of the same string literal within a single file.

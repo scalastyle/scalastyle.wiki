@@ -63,26 +63,12 @@ comments will have to bumped out to match. Styles that are hard to maintain aren
 the comment must be short. Work then goes into making the line as short as possible instead of as clear as possible. The comment usually ends up as cryptic as possible...."
 * "A systemic problem with endline comments is that it's hard to write a meaningful comment for one line of code. Most endline comments just repeat the line of code,
 which hurts more than it helps."
-* His comments on being hard to maintain when the size of the line changes are even more important in the age of automated refactorings. 
-
-## Regexp
-A check that makes sure that a specified pattern exists, exists less than a set number of times, or does not exist in the file. This check combines all the
-functionality provided by <a href="config_header.html#RegexpHeader">RegexpHeader</a>, <a href="config_misc.html#GenericIllegalRegexp">GenericIllegalRegexp</a> and
-<a href="config_misc.html#RequiredRegexp">RequiredRegexp</a>, except supplying the regular expression from a file. It differs from them in that it works in multiline mode.
-It's regular expression can span multiple lines and it checks this against the whole file at once. The others work in singleline mode.
-Their single or multiple regular expressions can only span one line. They check each of these against each line in the file in turn. <b>Note:</b> Because of the different
-mode of operation there may be some changes in the regular expressions used to achieve a particular end. In multiline mode...
-
-* ^ means beginning of a line, as opposed to beginning of input.
-* For beginning of input use \A.
-* $ means end of a line, as oposed to end of input.
-* For end of input use \Z.
-* Each line in the file is terminated with a newline character.
-
-<b>Note:</b> Not all regexp engines are created equal. Some provide extra functions that others do not and some elements of the syntax may vary.
-This check makes use of the <a href="http://java.sun.com/j2se/1.4.2/docs/api/java/util/regex/package-summary.html"> java.util.regex package</a>, please
-check its documentation for details of how to construct a regular expression to achive a particular goal. <b>Note:</b> When entering a regular expression as a parameter
-in the xml config file you must also take into account the xml rules. e.g. if you want to match a < symbol you need to enter &lt;. The regular expression should be entered on one line.
+* His comments on being hard to maintain when the size of the line changes are even more important in the age of automated refactorings.
 
 ## OuterTypeFilename
 Checks that the outer type name and the file name match. For example, the class Foo must be in a file named Foo.scala. 
+
+## PackageNameEqualsFSName
+Checks that the package name and the path to the filesystem match.
+Even though Scala let a package declaration can differ in its value from the path of the current file (à la Java),
+it could still be a good practice to enforce this symetry. Some tools require it and it make it easier to browse into the project.

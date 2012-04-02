@@ -1,10 +1,10 @@
 ## Purpose (Done)
 
-Using return in Scala is not idiomatic and is mainly supported for the sake of interoperability with Java.
+Using null in Scala is not idiomatic and is mainly supported for the sake of interoperability with Java.
 
 ## Pattern
 
-Any time return is referenced in the code.
+Any time null is referenced in the code.
 
 ## Configuration
 

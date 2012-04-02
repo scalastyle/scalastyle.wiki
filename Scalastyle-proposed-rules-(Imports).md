@@ -10,6 +10,8 @@ lead to problems when a new version of a library introduces name clashes.
 Checks for imports from a set of illegal packages. By default, the check rejects all sun.* packages since programs that contain direct calls to the sun.* packages are
 <a href="http://java.sun.com/products/jdk/faq/faq-sun-packages.html">not 100% Pure Java</a>. To reject other packages, set property illegalPkgs to a list of the illegal packages. 
 
+Still to be done: cope with renames i.e. import java.util.{List => JList}
+
 ## RedundantImport
 Checks for redundant import statements. An import statement is considered redundant if: 
 * It is a duplicate of another import. This is, when a class is imported more than once.
@@ -17,7 +19,7 @@ Checks for redundant import statements. An import statement is considered redund
 * The class imported is from the same package.
 
 ## UnusedImports
-Checks for unused import statements. Checkstyle uses a simple but very reliable algorithm to report on unused import statements.
+Checks for unused import statements. Scalastyle uses a simple but very reliable algorithm to report on unused import statements.
 An import statement is considered unused if:
 
 * It is not referenced in the file. The algorithm does not support wild-card imports like import scala.collection.mutable._;. Most IDE's provide very sophisticated checks for imports that handle wild-card imports.
@@ -36,8 +38,3 @@ Checks the ordering/grouping of imports. Features are:
 * sorts according to case: ensures that the comparison between imports is case sensitive
 * groups static imports: ensures the relative order between regular imports and static imports (see <a href="property_types.html#importOrder">import orders</a>)
 
-## ImportControl
-Controls what can be imported in each package. Useful for ensuring that application layering rules are not violated, especially on large projects.
-The DTD for a import control XML document is at <a href="http://www.puppycrawl.com/dtds/import_control_1_1.dtd">http://www.puppycrawl.com/dtds/import_control_1_1.dtd</a>.
-It contains documentation on each of the elements and attributes. The check validates a XML document when it loads the document. To validate against the above DTD,
-include the following document type declaration in your XML document: <pre> <!DOCTYPE import-control PUBLIC "-//Puppy Crawl//DTD Import Control 1.1//EN" "http://www.puppycrawl.com/dtds/import_control_1_1.dtd"> </pre> 

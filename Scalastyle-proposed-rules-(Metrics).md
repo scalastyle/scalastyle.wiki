@@ -17,8 +17,8 @@ The higher the DAC, the more complex the data structure (classes) of the system.
 The number of other classes a given class relies on. Also the square of this has been shown to indicate the amount of maintenence required in functional programs (on a file basis) at least. 
 
 ## CyclomaticComplexity
-Checks cyclomatic complexity against a specified limit. The complexity is measured by the number of if, while, do, for, ?:, catch, match, and operators &#x26;&#x26; and || (plus one)
-in the body of a constructor, method, static initializer, or instance initializer. It is a measure of the minimum number of possible paths through the source
+Checks cyclomatic complexity against a specified limit. The complexity is measured by the number of if, while, do, for, catch, match, and operators &#x26;&#x26; and || (plus one)
+in the body of a constructor, method, or initializer. It is a measure of the minimum number of possible paths through the source
 and therefore the number of required tests. Generally 1-4 is considered good, 5-7 ok, 8-10 consider re-factoring, and 11+ re-factor now!
 
 ## NPathComplexity
@@ -27,9 +27,12 @@ expressions (e.g., A &amp;&amp; B, C || D, etc.). Rationale: Nejmeh says that hi
 value were candidates for further decomposition - or at least a closer look.
 
 ## ScalaNCSS
-Determines complexity of methods, classes and files by counting the Non Commenting Source Statements (NCSS). Rougly said the NCSS metric is calculated by counting
-the source lines which are not comments, (nearly) equivalent to counting the semicolons and opening curly braces.<br/> The NCSS for a class is summarized
-from the NCSS of all its methods, the NCSS of its nested classes and the number of member variable declarations.<br/> The NCSS for a file is summarized from
-the ncss of all its top level classes, the number of imports and the package declaration.
-Rationale: Too large methods and classes are hard to read and costly to maintain. A large NCSS number often means that a method or class has too many
+Determines complexity of methods, classes and files by counting the Non Commenting Source Statements (NCSS). Rougly said the NCSS metric is
+calculated by counting the source lines which are not comments.
+
+The NCSS for a class is summarized from the NCSS of all its methods, the NCSS of its nested classes and the number of member variable declarations.
+
+The NCSS for a file is summarized from the ncss of all its top level classes, the number of imports and the package declaration.
+
+Rationale: Methods and classes which are too large are hard to read and costly to maintain. A large NCSS number often means that a method or class has too many
 responsabilities and/or functionalities which should be decomposed into smaller units. 
