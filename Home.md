@@ -1,4 +1,8 @@
-Welcome to the Scalastyle wiki. The following pages contain a list of proposed rules for Scalastyle. There is one page per category of rules. Each page contains a list of rules for that category.
+Welcome to the Scalastyle wiki.
+
+Note that in addition to the resources here on GitHub, the project has a [Google group](https://groups.google.com/forum/?fromgroups#!forum/scalastyle-users) for discussion.
+
+The following pages contain a list of proposed rules for Scalastyle. There is one page per category of rules. Each page contains a list of rules for that category.
 
 The list of rules and indeed categories are completely inspired by and stolen from the excellent Checkstyle.
 
