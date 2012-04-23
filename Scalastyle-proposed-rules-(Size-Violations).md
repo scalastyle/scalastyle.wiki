@@ -23,7 +23,7 @@ where the class is defined. Therefore long anonymous inner classes should usuall
 ## ParameterNumber (Done)
 Checks the number of parameters of a method or constructor.
 
-## OuterTypeNumber
+## OuterTypeNumber (Done)
 [MJF This could be a maximum rather than one]
 Checks for the number of types declared at the <i>outer</i> (or <i>root</i>) level in a file. Rationale: It is considered good practice to only define one outer type per file.
 

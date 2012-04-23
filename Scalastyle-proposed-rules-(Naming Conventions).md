@@ -38,9 +38,3 @@ Checks that the type parameter names follow the regular expression [A-Z]
 
 ### Parameters
 * regex: the regular expression to use
-
-## TypeParameterNames
-Checks that the type parameter names follow the regular expression [A-Z]
-
-### Parameters
-* regex: the regular expression to use
