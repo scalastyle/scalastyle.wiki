@@ -12,7 +12,7 @@ Rationale: If a source file becomes very long it is hard to understand. Therefor
 Checks for long lines. Rationale: Long lines are hard to read in printouts or if developers have limited screen space for the source code,
 e.g. if the IDE displays additional information like project tree, class hierarchy, etc. 
 
-## MethodLength
+## MethodLength (Done)
 Checks for long methods and constructors. Rationale: If a method becomes very long it is hard to understand. Therefore long methods should usually be refactored into
 several individual methods that focus on a specific task. 
 

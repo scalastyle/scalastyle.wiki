@@ -32,7 +32,7 @@ Checks for uncommented main() methods (debugging leftovers).
 Rationale: A main() method is often used for debug puposes. When debugging is finished, developers often forget to remove the method, which changes the API and
 increases the size of the resulting class/jar file. With the exception of the real program entry points, all main() methods should be removed/commented out of the sources. 
 
-## UpperEll
+## UpperEll (Done)
 Checks that long constants are defined with an upper ell. That is ' L' and not 'l'. looks a lot like 1. 
 
 ## Indentation

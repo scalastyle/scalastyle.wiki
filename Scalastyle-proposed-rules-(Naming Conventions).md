@@ -2,7 +2,7 @@ This page contains proposed rules for Scalastyle, category Naming Conventions.
 
 # Naming Conventions
 
-## MethodNames
+## MethodNames (Done)
 Checks that the method names follow the regular expression [a-z][a-zA-Z]*
 
 ### Parameters
