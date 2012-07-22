@@ -16,11 +16,6 @@ The higher the DAC, the more complex the data structure (classes) of the system.
 ## ClassFanOutComplexity
 The number of other classes a given class relies on. Also the square of this has been shown to indicate the amount of maintenence required in functional programs (on a file basis) at least. 
 
-## CyclomaticComplexity (Done)
-Checks cyclomatic complexity against a specified limit. The complexity is measured by the number of if, while, do, for, catch, match, and operators &#x26;&#x26; and || (plus one)
-in the body of a constructor, method, or initializer. It is a measure of the minimum number of possible paths through the source
-and therefore the number of required tests. Generally 1-4 is considered good, 5-7 ok, 8-10 consider re-factoring, and 11+ re-factor now!
-
 ## NPathComplexity
 The NPATH metric computes the number of possible execution paths through a function. It takes into account the nesting of conditional statements and multi-part boolean
 expressions (e.g., A &amp;&amp; B, C || D, etc.). Rationale: Nejmeh says that his group had an informal NPATH limit of 200 on individual routines; functions that exceeded this

@@ -146,3 +146,15 @@ Checks for the use of unnecessary parentheses.
 ## OneStatementPerLine
 Checks there is only one statement per line. The following line will be flagged as an error:
 ` x = 1; y = 2; // Two statements on a single line.` 
+
+
+## LazyValOverriding
+
+Avoid null during initialization of overriding val: see https://github.com/paulp/scala-faq/wiki/Initialization-Order.
+override val (with no 'lazy') or override def when abstract definition is a val and we are not in an early initialization block.
+
+### Configuration
+
+* early-init: accept only early-initialization block
+* lazy val: accept only lazy val
+* both

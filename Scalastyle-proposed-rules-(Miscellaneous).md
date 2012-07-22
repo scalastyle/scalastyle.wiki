@@ -1,9 +1,6 @@
 This page contains proposed rules for Scalastyle, section Miscellaneous.
 
 # Miscellaneous
-## NewlineAtEndOfFile
-Checks whether files end with a new line. Rationale: Any source files and text files in general should end with a newline character, especially when using
-SCM systems such as CVS. CVS will even print a warning when it encounters a file that doesn't end with a newline. 
 
 ## TodoComment
 A check for TODO: comments. Actually it is a generic <a href="http://java.sun.com/j2se/1.4.2/docs/api/java/util/regex/Pattern.html">regular expression</a> matcher on Scala comments.
@@ -31,9 +28,6 @@ The Translation check will find the typo in the german hello key, the missing ok
 Checks for uncommented main() methods (debugging leftovers).
 Rationale: A main() method is often used for debug puposes. When debugging is finished, developers often forget to remove the method, which changes the API and
 increases the size of the resulting class/jar file. With the exception of the real program entry points, all main() methods should be removed/commented out of the sources. 
-
-## UpperEll (Done)
-Checks that long constants are defined with an upper ell. That is ' L' and not 'l'. looks a lot like 1. 
 
 ## Indentation
 Checks correct indentation of Scala Code. The basic idea behind this is that while pretty printers are sometimes convienent for bulk reformats of legacy code,
