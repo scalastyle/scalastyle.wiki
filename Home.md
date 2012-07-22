@@ -31,4 +31,4 @@ List of categories:
 * <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Size-Violations)">Size Violations</a></strong>
 * <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Types)">Types</a></strong>
 * <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(Whitespace)">Whitespace</a></strong>
-* <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(XML-literals)">XML-literals</a></strong>
+* <strong><a href="/scalastyle/scalastyle/wiki/Scalastyle-proposed-rules-(XML)">XML</a></strong>

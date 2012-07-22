@@ -2,18 +2,8 @@ This page contains proposed rules for Scalastyle, for the category Coding.
 
 # Coding
 
-## CovariantEquals (Done)
-Checks that classes that define a covariant equals() method also override method equals(java.lang.Object).
-Inspired by <a href="http://www.cs.umd.edu/~pugh/java/bugs/docs/findbugsPaper.pdf">findbugs</a>.
-Rationale: Mistakenly defining a covariant equals() method without overriding method equals(java.lang.Object) can produce unexpected runtime behaviour. 
-
 ## EmptyStatement
 Detects empty statements (standalone ;). 
-
-## EqualsHashCode (Done)
-Checks that classes that override equals() also override hashCode().
-Rationale: The contract of equals() and hashCode() requires that equal objects have the same hashCode.
-Hence, whenever you override equals() you must override hashCode() to ensure that your class can be used in collections that are hash based. 
 
 ## FinalLocalVariable
 Checks that local variables that never have their values changed are declared val. The check can be configured to also check that unchanged parameters are declared val. 
@@ -28,10 +18,6 @@ A simple example is the java.lang.Boolean class. In order to save memory and CPU
 Constructor invocations should be replaced by calls to Boolean.valueOf(). Some extremely performance sensitive projects may require the use of factory methods
 for other classes as well, to enforce the usage of number caches or object pools.
 
-## MagicNumber (Partially done)
-Checks that there are no "magic numbers", where a magic number is a numeric literal that is not defined as a constant. By default, -1, 0, 1, and 2 are not considered to be magic numbers. 
-Currently, this just checks for the use of numbers other than those above. It should not warn about the use of magic number if the assignment is a simple val f = 4 in an object.
-
 ## MissingSwitchDefault
 Checks that pattern matches have "_" clause. Rationale: It's usually a good idea to introduce a default case in every pattern match statement.
 Even if the developer is sure that all currently possible cases are covered, this should be expressed in the default branch, e.g. by using an assertion.
@@ -39,10 +25,6 @@ This way the code is protected aginst later changes, e.g. introduction of new ty
 
 ## RedundantThrows
 Checks for redundant exceptions declared in throws clause such as duplicates, unchecked exceptions or subclasses of another declared exception.
-
-## SimplifyBooleanExpression
-Checks for overly complicated boolean expressions. Currently finds code like if (b == true), b || true, !false, etc.
-Rationale: Complex boolean logic makes code hard to understand and maintain.
 
 ## SimplifyBooleanReturn
 Checks for overly complicated boolean return statements. For example the following code `if (valid()) return false; else return true; `
@@ -57,37 +39,6 @@ Restricts nested if-else blocks to a specified depth (default = 1).
 
 ## NestedTryDepth
 Restricts nested try blocks to a specified depth (default = 1). 
-
-## NoClone (Done)
-Checks that the clone method is not overridden from the Object class.
-Rationale: The clone method relies on strange/hard to follow rules that do not work it all situations.
-Consequently, it is difficult to override correctly. Below are some of the rules/reasons why the clone method should be avoided.
-<ul> <li> Classes supporting the clone method should implement the Cloneable interface but the Cloneable interface does not include the clone method.
-As a result, it doesn't enforce the method override. </li>
-<li> The Cloneable interface forces the Object's clone method to work correctly. Without implementing it, the Object's clone method will throw a CloneNotSupportedException. </li>
-<li> Non-final classes must return the object returned from a call to super.clone(). </li>
-<li> Final classes can use a constructor to create a clone which is different from non-final classes. </li>
-<li> If a super class implements the clone method incorrectly all subclasses calling super.clone() are doomed to failure. </li>
-<li> If a class has references to mutable objects then those object references must be replaced with copies in the clone method after calling super.clone(). </li>
-<li> The clone method does not work correctly with final mutable object references because final references cannot be reassigned. </li>
-<li> If a super class overrides the clone method then all subclasses must provide a correct clone implementation. </li> </ul>
-Two alternatives to the clone method, in some cases, is a copy constructor or a static factory method to return copies of an object.
-Both of these approaches are simpler and do not conflict with final fields. The do not force the calling client to handle a CloneNotSuportException.
-They also are typed therefore no casting is necessary. Finally, they are more flexible since they can take interface types rather than concrete classes.
-Sometimes a copy constructor or static factory is not an acceptable alternative to the clone method.
-The example below highlights the limitation of a copy constructor (or static factory).
-Assume Square is a subclass for Shape. ` Shape s1 = new Square(); System.out.println(s1 instanceof Square); //true `
-...assume at this point the code knows nothing of s1 being a Square that's the beauty of polymorphism but the code wants to copy the Square which is declared as a Shape, its super type...
-` Shape s2 = new Shape(s1);
-//using the copy constructor System.out.println(s2 instanceof Square); //false `
-The working solution (without knowing about all subclasses and doing many casts) is to do the following (assuming correct clone implementation).
-` Shape s2 = s1.clone(); System.out.println(s2 instanceof Square); //true `
-Just keep in mind if this type of polymorphic cloning is required then a properly implemented clone method may be the best choice.
-Much of this information was taken from Effective Java: Programming Language Guide First Edition by Joshua Bloch pages 45-52.
-Give Bloch credit for writing an excellent book. This check is almost exactly the same as the {@link NoFinalizerCheck} 
-
-## NoFinalizer (Done)
-Verifies there are no finalize() methods defined in a class.
 
 ## SuperClone
 Checks that an overriding clone() method invokes super.clone(). Reference: <a href="http://java.sun.com/j2se/1.4.2/docs/api/java/lang/Object.html#clone()">Object.clone()</a>. 
@@ -146,7 +97,6 @@ Checks for the use of unnecessary parentheses.
 ## OneStatementPerLine
 Checks there is only one statement per line. The following line will be flagged as an error:
 ` x = 1; y = 2; // Two statements on a single line.` 
-
 
 ## LazyValOverriding
 

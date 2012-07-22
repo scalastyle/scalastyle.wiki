@@ -1,21 +1,6 @@
 This page contains proposed rules for Scalastyle, category Headers.
 
 # Headers
-## Header (Done)
-
-Checks that a source file begins with a specified header.
-Property headerFile specifies a file that contains the required header.
-Alternatively, the header specification can be set directly in the header property without the need for an external file.
-Property ignoreLines specifies the line numbers to ignore when matching lines in a header file.
-This property is very useful for supporting headers that contain copyright dates. For example, consider the following header:
-
-    line 1: ////////////////////////////////////////////////////////////////////
-    line 2: // scalastyle:
-    line 3: // Checks Scala source code for adherence to a set of rules.
-    line 4: // Copyright (C) 2011 SEGL
-    line 5: ////////////////////////////////////////////////////////////////////
-
-Since the year information will change over time, you can tell Scalastyle to ignore line 4 by setting property ignoreLines to 4. 
 
 ## RegexpHeader
 Checks the header of a source file against a header that contains a <a href="http://java.sun.com/j2se/1.4.2/docs/api/java/util/regex/Pattern.html">regular expression</a>
