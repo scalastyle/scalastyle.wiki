@@ -56,10 +56,6 @@ of interfaces and as such are not types themselves.
 [MJF] TODO to be updated to fit in with Scala Style guide
 According to <a href="http://java.sun.com/docs/codeconv/html/CodeConventions.doc2.html#1852"> Code Conventions for the Java Programming Language</a> , the parts of a class or interface declaration should appear in the following order: <ol> <li> Class (static) variables. First the public class variables, then the protected, then package level (no access modifier), and then the private. </li> <li> Instance variables. First the public class variables, then the protected, then package level (no access modifier), and then the private. </li> <li> Constructors </li> <li> Methods </li> </ol> 
 
-## MultipleStringLiterals
-Checks for multiple occurrences of the same string literal within a single file.
-Rationale: Code duplication makes maintenance more difficult, so it can be better to replace the multiple occurrences with a constant.
-
 ## MultipleVariableDeclarations
 [MJF] update for Scala style guide
 Checks that each variable declaration is in its own statement and on its own line.
