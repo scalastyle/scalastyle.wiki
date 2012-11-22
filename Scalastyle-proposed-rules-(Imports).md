@@ -27,3 +27,8 @@ Checks the ordering/grouping of imports. Features are:
 * sorts according to case: ensures that the comparison between imports is case sensitive
 * groups static imports: ensures the relative order between regular imports and static imports (see <a href="property_types.html#importOrder">import orders</a>)
 
+## Syntax
+Checks syntax of imports. Features are:
+
+* full imports: ensures that imports declare the full package (some exceptions should be possible when it is common, e.g. allow `import scalaz._; import Scalaz._`)
+
