@@ -64,5 +64,13 @@ Checks that the outer type name and the file name match. For example, the class 
 
 ## PackageNameEqualsFSName
 Checks that the package name and the path to the filesystem match.
-Even though Scala let a package declaration can differ in its value from the path of the current file (à la Java),
-it could still be a good practice to enforce this symetry. Some tools require it and it make it easier to browse into the project.
+Even though Scala let a package declaration can differ in its value from the path of the current file (ï¿½ la Java),
+it could still be a good practice to enforce this symmetry. Some tools require it and it make it easier to browse into the project.
+
+## Possible Incorrect Semicolon Inference
+Checks if a semicolon is inferred at a position where it should not be inferred.
+```scala
+def f = 10
+  +3
+```
+In this example `+3` is dead code because a semicolon in inferred after 10.
