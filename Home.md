@@ -4,21 +4,18 @@ Most of the documentation has now moved to [http://www.scalastyle.org](http://ww
 
 Note that in addition to the resources here on GitHub, the project has a [Google group](https://groups.google.com/forum/?fromgroups#!forum/scalastyle-users) for discussion.
 
-The following pages contain a list of proposed rules for Scalastyle. There is one page per category of rules. Each page contains a list of rules for that category.
+The following pages contain a list of proposed rules for Scalastyle.
 
 The list of rules and indeed categories are completely inspired by and stolen from the excellent [Checkstyle](http://checkstyle.sourceforge.net/).
 
-Please feel free to modify the text of these pages, in particular:
+Please feel free to modify the text of this pages, in particular:
 
 * adding new rules that you want
 * refining the rules that are here with more concrete requirements
 
-This page contains proposed rules for Scalastyle, for the category Annotations.
-
 # Annotations
 ## MissingDeprecated
 Verifies that both the java.lang.Deprecated annotation is present and the @deprecated Scaladoc tag is present when either is present. 
-This page contains proposed rules for Scalastyle, for the category Block Checks.
 
 # Block Checks
 ## EmptyBlock
@@ -37,7 +34,6 @@ Restricts throws statements to a specified count (default = 1). Rationale: Excep
 Declaring a method to throw too many differently rooted exceptions makes exception handling onerous and leads to poor programming practices such as catch (Exception).
 This check forces developers to put exceptions into a heirachy such that in the simplest case,
 only one type of exception need be checked for by a caller but allows any sub-classes to be caught specifically if necessary. 
-This page contains proposed rules for Scalastyle, for the category Coding.
 
 # Coding
 
@@ -204,7 +200,6 @@ Checks that the variable names follow the regular expression [a-z][a-zA-Z]*
 
 ### Parameters
 * regex: the regular expression to use
-This page contains proposed rules for Scalastyle, category Scaladoc.
 
 # Scaladoc Comments
 ## ScaladocPackage
@@ -264,7 +259,7 @@ This code example does not compile and fails with the following cryptic error me
          def inner[A](a: A) = f(a)
                                 ^
 ```
-Scalastyle can do a better job and raise a warning on the declaration of the type parameter of `inner`.This page contains proposed rules for Scalastyle, category Whitespace.
+Scalastyle can do a better job and raise a warning on the declaration of the type parameter of `inner`.
 
 # Whitespace
 
