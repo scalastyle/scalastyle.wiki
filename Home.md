@@ -160,7 +160,7 @@ def f = 10
 ```
 In this example `+3` is dead code because a semicolon in inferred after 10.
 
-##Allow Early Return Without Return Value
+## Allow Early Return Without Return Value
 Early return statements should be allowed when their only sense is to halt method execution. All other return statements should raise an error.
 ```scala
 def f(i: Int) {
